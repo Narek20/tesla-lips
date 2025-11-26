@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "language": "Language"
+  },
+
+  "cart": {
+    "empty": "Your cart is empty.",
+    "goToCatalog": "Go to catalog →",
+    "remove": "Remove",
+    "total": "Total",
+    "checkout": "Checkout",
+    "yourCart": "Your Cart"
+  },
+
+  "catalog": {
+    "title": "Catalog",
+    "filters": {
+      "model": "Model",
+      "finish": "Finish"
+    },
+    "noResults": "No parts match selected filters."
+  },
+
+  "product": {
+    "addToCart": "Add to Cart",
+    "added": "Added ✓",
+
+    "descriptionTitle": "Description",
+    "description": "High-quality styling part designed specifically for {model}. Made from durable ABS and finished in {finish}. Bolt-on fitment, aggressive look, and OEM-quality alignment.",
+
+    "specsTitle": "Specifications",
+    "compatibility": "Model compatibility",
+    "finish": "Finish",
+    "material": "Material: ABS / carbon-look composite",
+
+    "installationLabel": "Installation",
+    "installationText": "Bolt-on (no cutting needed)",
+
+    "shippingLabel": "Shipping",
+    "shippingText": "5–12 days"
+  },
+
+  "home": {
+    "heroTitle1": "Aggressive lips &",
+    "heroTitle2": "restyling",
+    "heroTitle3": "parts for",
+    "heroTitle4": "Tesla owners who hate stock.",
+    "heroText": "Curated front lips, diffusers, spoilers and side skirts for Model 3 / Y / S. Bolt-on, no bullshit fitment. Worldwide shipping.",
+    "browseCatalog": "Browse catalog",
+    "requestCustomKit": "Request custom kit",
+    "featured": "Featured lips",
+    "viewFullCatalog": "View full catalog →"
+  },
+
+  "footer": {
+    "description": "Premium lips, spoilers and styling parts for Tesla enthusiasts. High quality, aggressive fitment, worldwide shipping.",
+    "navigation": "Navigation",
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "contact": "Contact Us",
+    "company": "Company",
+    "location": "Location: Yerevan, Armenia",
+    "hours": "Hours: Mon–Sat / 10:00–19:00",
+    "email": "Email",
+    "rights": "All rights reserved."
+  },
+
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Got questions about fitment, shipping or custom orders? Drop us a message and we’ll get back to you.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "your@email.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell us what Tesla you drive and what you’re looking for.",
+    "send": "Send message",
+    "disclaimer": "We usually respond within 24 hours on business days.",
+    "infoTitle": "Direct contact",
+    "infoText": "If you prefer, you can also reach out via email or phone. We speak English, Armenian and Russian.",
+    "locationLabel": "Location:",
+    "location": "Yerevan, Armenia",
+    "hoursLabel": "Hours:",
+    "hours": "Mon–Sat / 10:00–19:00",
+    "phoneLabel": "Phone:"
+  },
+
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Enter your details to complete the order. We’ll contact you to confirm fitment and shipping.",
+    "nameLabel": "Full name",
+    "namePlaceholder": "Your full name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "phoneLabel": "Phone",
+    "phonePlaceholder": "+374...",
+    "addressLabel": "Address",
+    "addressPlaceholder": "Street, building, apartment",
+    "cityLabel": "City",
+    "cityPlaceholder": "City / region",
+    "notesLabel": "Notes",
+    "notesPlaceholder": "Anything we should know? (vin, color, extra wishes…)",
+    "placeOrder": "Place order",
+    "processing": "Processing...",
+    "validationRequired": "Please fill in name, email and address.",
+    "validationEmptyCart": "Your cart is empty.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "summaryTitle": "Order summary",
+    "summaryEmpty": "No items in your cart.",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingValue": "Calculated after confirmation",
+    "total": "Total",
+    "thanksTitle": "Order placed",
+    "thanksSubtitle": "We’ve received your order. We’ll contact you via email or phone to confirm all details.",
+    "backToCatalog": "Back to catalog"
+  }
+}
